@@ -1,8 +1,10 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="assets/banner.svg" alt="Hologram Apps" width="100%">
+  <img src="assets/readme-banner-PLACEHOLDER.png" alt="UOR Foundation provisional banner used by The Foundry; placeholder not approved" width="100%">
+</p>
 
+<p align="center"><em>Temporary UOR Foundation placeholder artwork; no Foundry-specific brand approval implied.</em></p>
 
 <p align="center">
   <a href="../holo-os/README.md"><img src="https://img.shields.io/badge/Runs%20on-Hologram%20OS-7DEFC9?style=for-the-badge" alt="Runs on Hologram OS"></a>
