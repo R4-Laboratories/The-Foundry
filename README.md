@@ -7,11 +7,10 @@
 <p align="center"><em>Temporary UOR Foundation placeholder artwork; no Foundry-specific brand approval implied.</em></p>
 
 <p align="center">
-  <a href="https://github.com/Hologram-Technologies/hologram-os"><img src="https://img.shields.io/badge/Runs%20on-Hologram%20OS-7DEFC9?style=for-the-badge" alt="Runs on Hologram OS"></a>
-  <a href="#what-makes-them-different"><img src="https://img.shields.io/badge/100%25-serverless-5B8CFF?style=for-the-badge" alt="100% serverless"></a>
-  <a href="#build-your-own"><img src="https://img.shields.io/badge/Free%20to-build%20%26%20share-3FB950?style=for-the-badge" alt="Free to build and share"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-3FB950?style=for-the-badge" alt="License MIT"></a>                       
-
+  <a href="VERIFICATION.md"><img src="https://img.shields.io/badge/policy-verification%20required-718096" alt="Verification policy"></a>
+  <a href="#rust-workspace"><img src="https://img.shields.io/badge/source-Rust%20workspace-718096" alt="Rust workspace"></a>
+  <a href="#lean-4-formal-layer"><img src="https://img.shields.io/badge/source-Lean%204-718096" alt="Lean 4 formal layer"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-718096" alt="MIT license"></a>
 </p>
 
 # The UOR Foundry
