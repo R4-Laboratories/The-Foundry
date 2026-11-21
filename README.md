@@ -10,7 +10,7 @@
   <a href="VERIFICATION.md"><img src="https://img.shields.io/badge/policy-verification%20required-718096" alt="Verification policy"></a>
   <a href="#rust-workspace"><img src="https://img.shields.io/badge/source-Rust%20workspace-718096" alt="Rust workspace"></a>
   <a href="#lean-4-formal-layer"><img src="https://img.shields.io/badge/source-Lean%204-718096" alt="Lean 4 formal layer"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-718096" alt="MIT license"></a>
+  <a href="LICENSE-MIT"><img src="https://img.shields.io/badge/license-MIT-718096" alt="MIT license"></a>
 </p>
 
 # The UOR Foundry
@@ -233,6 +233,6 @@ HEAD with the root toolchain (see the per-ADR gate run under
 
 ## License
 
-MIT (see `LICENSE`), dual-licensed Apache-2.0 / MIT (`LICENSE-APACHE`,
+MIT (see `LICENSE-MIT`), dual-licensed Apache-2.0 / MIT (`LICENSE-APACHE`,
 `LICENSE-MIT`). See `CONTRACT.md` for the contract boundary and
-`TEMPLATE-CONTRACT.md` / `TEMPLATE-Verification.md` for template conformance.
+`TEMPLATE-CONTRACT.md` / `TEMPLATE-VERIFICATION.md` for template conformance.
