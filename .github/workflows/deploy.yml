@@ -4,6 +4,10 @@ on:
   push:
     branches:
       - main
+    # A role-evidence directory is not a site source or deployment input.
+    # Mixed source + documentation pushes still deploy normally.
+    paths-ignore:
+      - 'MAINTAINERS.md'
   workflow_dispatch:
 
 permissions:
